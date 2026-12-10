@@ -25,3 +25,4 @@ The date is the month the pull request was merged. Every note has the same five 
 | Pull request | Change | Finding |
 |---|---|---|
 | [flask #5928](reviews/2026-02-flask-5928.md) | All teardown callbacks run even when one raises | The exception that reaches the caller is now an `ExceptionGroup`, and neither the changelog nor the docs say so |
+| [requests #7328](reviews/2026-04-requests-7328.md) | A response no longer appears in its own redirect history | No gap. The new test fails on the parent commit |
