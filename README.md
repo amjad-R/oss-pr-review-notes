@@ -26,3 +26,4 @@ The date is the month the pull request was merged. Every note has the same five 
 |---|---|---|
 | [flask #5928](reviews/2026-02-flask-5928.md) | All teardown callbacks run even when one raises | The exception that reaches the caller is now an `ExceptionGroup`, and neither the changelog nor the docs say so |
 | [requests #7328](reviews/2026-04-requests-7328.md) | A response no longer appears in its own redirect history | No gap. The new test fails on the parent commit |
+| [mlflow #28289](reviews/2026-11-mlflow-28289.md) | A dataset row's trace is no longer scored when `predict_fn` produced none | Correct. Open question on what trace based scorers should do with a missing trace |
